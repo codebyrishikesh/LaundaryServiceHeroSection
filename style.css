@@ -1,0 +1,127 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background-color:#f8f9fb;
+}
+
+/* Navbar */
+
+nav{
+    width:100%;
+    padding:25px 60px;
+}
+
+.logo{
+    display:inline-block;
+    width:20%;
+    vertical-align:middle;
+}
+
+.logo h2{
+    color:#374151;
+}
+
+nav ul{
+    display:inline-block;
+    width:55%;
+    text-align:center;
+    vertical-align:middle;
+}
+
+nav ul li{
+    display:inline-block;
+    margin:0 15px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#6b7280;
+}
+
+.user-btn{
+    width:90px;
+    height:40px;
+    border:none;
+    border-radius:10px;
+    background:#e6f4ff;
+    color:#2196f3;
+    cursor:pointer;
+}
+
+/* Hero Section */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+.hero{
+    width:100vw;
+    height:100vh;
+}
+
+.left-div{
+    width:45%;
+    display:inline-block;
+    vertical-align:middle;
+    margin-top:20vh;
+    margin-left:8vw;
+}
+
+.left-div h1{
+    font-size:3rem;
+    color:#3f4c5a;
+    line-height:1.3;
+}
+
+.left-div span{
+    color:#1ea7fd;
+}
+
+.left-div p{
+    margin-top:20px;
+    color:#7a7a7a;
+    line-height:1.8;
+    width:80%;
+}
+
+.left-div button{
+    margin-top:30px;
+    padding:15px 35px;
+    border:none;
+    border-radius:10px;
+    background-color:#1ea7fd;
+    color:white;
+    cursor:pointer;
+}
+
+.right-div{
+    width:40%;
+    display:inline-block;
+    vertical-align:middle;
+    text-align:center;
+    margin-top:12vh;
+}
+
+.right-div img{
+    width:80%;
+    height:auto;
+}
+
+/* Image Section */
+
+.hero-image{
+    width:50%;
+    display:inline-block;
+    text-align:center;
+    vertical-align:middle;
+}
+
+.hero-image img{
+    width:450px;
+    height:auto;
+}
